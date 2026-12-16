@@ -3,7 +3,7 @@
   "kdf": "PBKDF2-SHA-256",
   "iterations": 310000,
   "cipher": "AES-256-GCM",
-  "salt": "",
-  "iv": "",
-  "ciphertext": ""
+  "salt": "COekHbFtvbs9K/iCCRB85Q==",
+  "iv": "rxpSNz45Jcs5teIV",
+  "ciphertext": "44EZ1L4EEq9zQ2yygILLwnXv"
 }
